@@ -23,3 +23,17 @@
 //
 // -- This will overwrite an existing command --
 // Cypress.Commands.overwrite('visit', (originalFn, url, options) => { ... })
+
+const bookStore = require("../pages/BookStorePage");
+const textBox = require("../pages/TextBoxPage");
+
+// login using BookStorePage
+Cypress.Commands.add("loginApp", (username, password) => {
+  bookStore.login(username, password);
+});
+
+// fill text box form
+Cypress.Commands.add("fillTextBox", (data) => {
+  textBox.visit();
+  textBox.fillForm(data);
+});

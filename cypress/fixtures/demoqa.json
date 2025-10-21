@@ -1,0 +1,16 @@
+{
+  "user": {
+    "username": "testuser",
+    "password": "Test@1234",
+    "email": "gloria@example.com"
+  },
+  "form": {
+    "name": "Gloria Tampuri",
+    "email": "gloria@example.com",
+    "currentAddress": "123 Main St",
+    "permanentAddress": "456 Secondary St"
+  },
+  "bookSearch": {
+    "query": "Python"
+  }
+}
